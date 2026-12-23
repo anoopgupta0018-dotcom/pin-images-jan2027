@@ -1,1 +1,3 @@
-Pin images for scheduled Pinterest posts, January 2027.
+# Pin images
+
+Images for Anoop Gupta Books pins, https://onlineebook.in
